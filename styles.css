@@ -99,6 +99,7 @@ input[type="range"] {
     flex: 1;
     height: 8px;
     -webkit-appearance: none;
+    appearance: none;
     background: #ddd;
     border-radius: 4px;
     outline: none;
