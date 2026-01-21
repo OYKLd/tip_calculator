@@ -43,12 +43,11 @@ Ce projet est le **neuvième** du défi personnel **100 projets en 2026**.
 
 ---
 
-## 📸 Captures d’écran
-_Ajouter des captures de l’application ici_
-
+## Captures d’écran
+![alt text](image.png)
 ---
 
-## 🧠 Ce que j’ai appris
+## Ce que j’ai appris
 - Gestion des événements sur les inputs
 - Calculs dynamiques en JavaScript
 - Mise à jour instantanée du DOM
@@ -56,7 +55,7 @@ _Ajouter des captures de l’application ici_
 
 ---
 
-## 🔮 Améliorations possibles
+## Améliorations possibles
 - Partage de l’addition entre plusieurs personnes
 - Arrondi intelligent du total
 - Historique des calculs
@@ -64,11 +63,5 @@ _Ajouter des captures de l’application ici_
 
 ---
 
-## 🏁 Statut du projet
-✅ **Projet terminé**
-
----
-
-## 🚀 À propos du défi
-Ce projet fait partie du défi **100 projets en 2026**, visant à développer progressivement des applications jusqu’à une application finale startup-ready.
-
+## Statut du projet
+ **Projet terminé**
