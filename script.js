@@ -62,9 +62,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const tipAmount = (billAmount * (currentTipPercent / 100)) / numberOfPeople;
         const totalPerPerson = (billAmount / numberOfPeople) + tipAmount;
         
-        // Mettre à jour l'affichage
-        tipAmountDisplay.textContent = `${tipAmount.toFixed(2)} €`;
-        totalAmountDisplay.textContent = `${totalPerPerson.toFixed(2)} €`;
+        // Mettre à jour l'affichage en FCFA (sans décimales)
+        tipAmountDisplay.textContent = `${Math.round(tipAmount).toLocaleString('fr-FR')} FCFA`;
+        totalAmountDisplay.textContent = `${Math.round(totalPerPerson).toLocaleString('fr-FR')} FCFA`;
     }
     
     // Réinitialiser la calculatrice
@@ -73,8 +73,8 @@ document.addEventListener('DOMContentLoaded', () => {
         peopleInput.value = '1';
         tipSlider.value = '15';
         tipPercentDisplay.textContent = '15%';
-        tipAmountDisplay.textContent = '0.00 €';
-        totalAmountDisplay.textContent = '0.00 €';
+        tipAmountDisplay.textContent = '0 FCFA';
+        totalAmountDisplay.textContent = '0 FCFA';
         currentTipPercent = 15;
         resetButton.disabled = true;
         
